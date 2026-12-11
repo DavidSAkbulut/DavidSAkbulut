@@ -16,6 +16,15 @@ I build **free, open-source, privacy-first tools**: no accounts, no ads, no trac
 | **[Smyrna Cyber Academy](https://smyrna-pergamum.github.io/smyrna-cyber-awareness-academy/)** | Cybersecurity awareness training: 28 lessons, quizzes and certificates in 7 languages. | Browser |
 | **[NovaShop Security Lab](https://github.com/smyrna-pergamum/NovaShop-Security-Lab)** | Hands-on web security lab: a deliberately vulnerable shop with a 5-step exploit scenario (SQL injection, XSS, access control) and the fix for each step. Run it locally only. | Local (Node.js) |
 
+## 🖥️ System & desktop
+
+| Project | What it does | Platform |
+|---|---|---|
+| **[SPINNAKER](https://github.com/smyrna-pergamum/SPINNAKER-windows-themes)** | Windows 11 theme studio: 66 curated themes including live weather wallpaper, dock, dynamic island, clock and widgets. No cloud, no account. | Windows |
+| **[NAVARCH](https://github.com/smyrna-pergamum/NAVARCH-system-properties)** | System properties with a glass UI: 16 panels covering hardware, software, services, users, event log, registry and more. Cross-platform, read-only, no extra tools needed. | Windows · Linux · macOS |
+| **[PORTHOLE](https://github.com/smyrna-pergamum/PORTHOLE)** | Turn your Android phone into a second screen, system monitor, touchpad and control deck. Six modes, three transports. No cloud, no account. | Android → Windows |
+| **[GlassAI Desktop](https://github.com/smyrna-pergamum/glassai-linux-desktop)** | Glassmorphic Linux desktop environment (Openbox + Electron + picom) with a built-in local AI assistant. Ships as a Mint-based ISO and a standalone deb. | Linux |
+
 ## 🏢 Office & documents
 
 | Project | What it does | Platform |
@@ -29,6 +38,7 @@ I build **free, open-source, privacy-first tools**: no accounts, no ads, no trac
 | Project | What it does |
 |---|---|
 | **[Claude Code Fallback](https://github.com/smyrna-pergamum/Claude-Code-Fallback)** | Keep Claude Code working when you hit your limit: falls back to free APIs or local models (Ollama, LM Studio, llama.cpp). Includes CC Desk, a desktop app for keys and models. |
+| **[STOWAWAY](https://github.com/smyrna-pergamum/STOWAWAY-portable-ai)** | Put a full local AI on any USB stick. The builder formats the drive and installs llama.cpp, the Stowaway Agent (AI coder) and Open WebUI with CUDA and Metal support. Runs on Windows, macOS and Linux with no install. [Website](https://smyrna-pergamum.github.io/STOWAWAY-portable-ai/) |
 | **[Web Design Skills](https://smyrna-pergamum.github.io/web-design-skills/)** | A library of web design skills for AI coding agents (Claude Code, Codex, Cursor, Copilot and more), each with a live reference site and copy-ready components. |
 
 ## 🌱 Everyday apps
